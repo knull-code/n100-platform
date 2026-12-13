@@ -1,0 +1,12 @@
+table,rows_in_source,rejected_no_company,rejected_duplicates,rows_loaded
+companies,92,0,0,92
+profitandloss,1276,99,13,1164
+balancesheet,1312,85,169,1058
+cashflow,1187,89,35,1063
+analysis,20,4,0,16
+documents,1585,128,0,1457
+prosandcons,16,2,0,14
+sectors,92,0,0,92
+stock_prices,5520,0,0,5520
+financial_ratios,1184,24,0,1160
+peer_groups,56,0,0,56

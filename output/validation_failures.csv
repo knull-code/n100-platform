@@ -1,0 +1,331 @@
+rule_id,severity,table,key,detail
+DQ-13,WARNING,profit_loss,219,OPM 1353.0 outside -100..100
+DQ-13,WARNING,profit_loss,220,OPM 2307.0 outside -100..100
+DQ-13,WARNING,profit_loss,221,OPM 3097.0 outside -100..100
+DQ-13,WARNING,profit_loss,222,OPM 3466.0 outside -100..100
+DQ-13,WARNING,profit_loss,223,OPM -5715.0 outside -100..100
+DQ-13,WARNING,profit_loss,224,OPM -10277.0 outside -100..100
+DQ-13,WARNING,profit_loss,225,OPM -5447.0 outside -100..100
+DQ-13,WARNING,profit_loss,226,OPM -9859.0 outside -100..100
+DQ-13,WARNING,profit_loss,227,OPM -2510.0 outside -100..100
+DQ-13,WARNING,profit_loss,228,OPM 3170.0 outside -100..100
+DQ-13,WARNING,profit_loss,229,OPM 13857.0 outside -100..100
+DQ-13,WARNING,profit_loss,230,OPM 11952.0 outside -100..100
+DQ-13,WARNING,profit_loss,231,OPM 9061.0 outside -100..100
+DQ-13,WARNING,profit_loss,258,OPM 1367.0 outside -100..100
+DQ-13,WARNING,profit_loss,259,OPM 1986.0 outside -100..100
+DQ-13,WARNING,profit_loss,260,OPM 2867.0 outside -100..100
+DQ-13,WARNING,profit_loss,261,OPM 3935.0 outside -100..100
+DQ-13,WARNING,profit_loss,262,OPM 6310.0 outside -100..100
+DQ-13,WARNING,profit_loss,263,OPM 7608.0 outside -100..100
+DQ-13,WARNING,profit_loss,264,OPM 6314.0 outside -100..100
+DQ-13,WARNING,profit_loss,265,OPM 9906.0 outside -100..100
+DQ-13,WARNING,profit_loss,266,OPM 16018.0 outside -100..100
+DQ-13,WARNING,profit_loss,267,OPM 19987.0 outside -100..100
+DQ-13,WARNING,profit_loss,268,OPM 21417.0 outside -100..100
+DQ-13,WARNING,profit_loss,269,OPM 1006.0 outside -100..100
+DQ-13,WARNING,profit_loss,270,OPM 809.0 outside -100..100
+DQ-13,WARNING,profit_loss,271,OPM 902.0 outside -100..100
+DQ-13,WARNING,profit_loss,272,OPM -11700.0 outside -100..100
+DQ-13,WARNING,profit_loss,273,OPM -4372.0 outside -100..100
+DQ-13,WARNING,profit_loss,274,OPM -9197.0 outside -100..100
+DQ-13,WARNING,profit_loss,275,OPM -5414.0 outside -100..100
+DQ-13,WARNING,profit_loss,276,OPM -11728.0 outside -100..100
+DQ-13,WARNING,profit_loss,277,OPM -6957.0 outside -100..100
+DQ-13,WARNING,profit_loss,278,OPM -2948.0 outside -100..100
+DQ-13,WARNING,profit_loss,279,OPM 6329.0 outside -100..100
+DQ-13,WARNING,profit_loss,280,OPM 4102.0 outside -100..100
+DQ-13,WARNING,profit_loss,281,OPM 3526.0 outside -100..100
+DQ-13,WARNING,profit_loss,360,OPM 655.0 outside -100..100
+DQ-13,WARNING,profit_loss,361,OPM -672.0 outside -100..100
+DQ-13,WARNING,profit_loss,362,OPM -621.0 outside -100..100
+DQ-13,WARNING,profit_loss,363,OPM -8008.0 outside -100..100
+DQ-13,WARNING,profit_loss,364,OPM -5775.0 outside -100..100
+DQ-13,WARNING,profit_loss,365,OPM -13350.0 outside -100..100
+DQ-13,WARNING,profit_loss,366,OPM -11590.0 outside -100..100
+DQ-13,WARNING,profit_loss,367,OPM -12867.0 outside -100..100
+DQ-13,WARNING,profit_loss,368,OPM -18367.0 outside -100..100
+DQ-13,WARNING,profit_loss,369,OPM -13657.0 outside -100..100
+DQ-13,WARNING,profit_loss,370,OPM -9877.0 outside -100..100
+DQ-13,WARNING,profit_loss,371,OPM -7745.0 outside -100..100
+DQ-13,WARNING,profit_loss,372,OPM -8985.0 outside -100..100
+DQ-13,WARNING,profit_loss,373,OPM 472.0 outside -100..100
+DQ-13,WARNING,profit_loss,374,OPM 578.0 outside -100..100
+DQ-13,WARNING,profit_loss,375,OPM 696.0 outside -100..100
+DQ-13,WARNING,profit_loss,376,OPM 899.0 outside -100..100
+DQ-13,WARNING,profit_loss,377,OPM 1143.0 outside -100..100
+DQ-13,WARNING,profit_loss,378,OPM 1451.0 outside -100..100
+DQ-13,WARNING,profit_loss,379,OPM 1888.0 outside -100..100
+DQ-13,WARNING,profit_loss,380,OPM 1699.0 outside -100..100
+DQ-13,WARNING,profit_loss,381,OPM 2094.0 outside -100..100
+DQ-13,WARNING,profit_loss,382,OPM 2924.0 outside -100..100
+DQ-13,WARNING,profit_loss,383,OPM 3515.0 outside -100..100
+DQ-13,WARNING,profit_loss,384,OPM 4548.0 outside -100..100
+DQ-13,WARNING,profit_loss,385,OPM 5175.0 outside -100..100
+DQ-13,WARNING,profit_loss,386,OPM 2214.0 outside -100..100
+DQ-13,WARNING,profit_loss,387,OPM 2147.0 outside -100..100
+DQ-13,WARNING,profit_loss,388,OPM 2163.0 outside -100..100
+DQ-13,WARNING,profit_loss,389,OPM 2480.0 outside -100..100
+DQ-13,WARNING,profit_loss,390,OPM 2496.0 outside -100..100
+DQ-13,WARNING,profit_loss,391,OPM 2826.0 outside -100..100
+DQ-13,WARNING,profit_loss,392,OPM 3097.0 outside -100..100
+DQ-13,WARNING,profit_loss,393,OPM 3206.0 outside -100..100
+DQ-13,WARNING,profit_loss,394,OPM 4252.0 outside -100..100
+DQ-13,WARNING,profit_loss,395,OPM 4553.0 outside -100..100
+DQ-13,WARNING,profit_loss,396,OPM 5027.0 outside -100..100
+DQ-13,WARNING,profit_loss,397,OPM 6291.0 outside -100..100
+DQ-13,WARNING,profit_loss,398,OPM 6906.0 outside -100..100
+DQ-13,WARNING,profit_loss,399,OPM 18087.0 outside -100..100
+DQ-13,WARNING,profit_loss,400,OPM 17766.0 outside -100..100
+DQ-13,WARNING,profit_loss,401,OPM 17343.0 outside -100..100
+DQ-13,WARNING,profit_loss,402,OPM 18714.0 outside -100..100
+DQ-13,WARNING,profit_loss,403,OPM 12448.0 outside -100..100
+DQ-13,WARNING,profit_loss,404,OPM 9288.0 outside -100..100
+DQ-13,WARNING,profit_loss,405,OPM 25007.0 outside -100..100
+DQ-13,WARNING,profit_loss,406,OPM 21581.0 outside -100..100
+DQ-13,WARNING,profit_loss,407,OPM 18628.0 outside -100..100
+DQ-13,WARNING,profit_loss,408,OPM 24721.0 outside -100..100
+DQ-13,WARNING,profit_loss,409,OPM 44232.0 outside -100..100
+DQ-13,WARNING,profit_loss,410,OPM 47971.0 outside -100..100
+DQ-13,WARNING,profit_loss,411,OPM 46610.0 outside -100..100
+DQ-13,WARNING,profit_loss,568,OPM 3534.0 outside -100..100
+DQ-13,WARNING,profit_loss,569,OPM 5602.0 outside -100..100
+DQ-13,WARNING,profit_loss,570,OPM 7214.0 outside -100..100
+DQ-13,WARNING,profit_loss,571,OPM 9037.0 outside -100..100
+DQ-13,WARNING,profit_loss,572,OPM 11374.0 outside -100..100
+DQ-13,WARNING,profit_loss,573,OPM 13374.0 outside -100..100
+DQ-13,WARNING,profit_loss,574,OPM 16592.0 outside -100..100
+DQ-13,WARNING,profit_loss,575,OPM 14593.0 outside -100..100
+DQ-13,WARNING,profit_loss,576,OPM 16848.0 outside -100..100
+DQ-13,WARNING,profit_loss,577,OPM 20795.0 outside -100..100
+DQ-13,WARNING,profit_loss,578,OPM 29932.0 outside -100..100
+DQ-13,WARNING,profit_loss,579,OPM -44685.0 outside -100..100
+DQ-13,WARNING,profit_loss,580,OPM -57587.0 outside -100..100
+DQ-13,WARNING,profit_loss,581,OPM 525.0 outside -100..100
+DQ-13,WARNING,profit_loss,582,OPM 605.0 outside -100..100
+DQ-13,WARNING,profit_loss,583,OPM 874.0 outside -100..100
+DQ-13,WARNING,profit_loss,584,OPM 953.0 outside -100..100
+DQ-13,WARNING,profit_loss,585,OPM 972.0 outside -100..100
+DQ-13,WARNING,profit_loss,586,OPM 1074.0 outside -100..100
+DQ-13,WARNING,profit_loss,587,OPM 1215.0 outside -100..100
+DQ-13,WARNING,profit_loss,588,OPM 1141.0 outside -100..100
+DQ-13,WARNING,profit_loss,589,OPM 1235.0 outside -100..100
+DQ-13,WARNING,profit_loss,590,OPM 778.0 outside -100..100
+DQ-13,WARNING,profit_loss,592,OPM 531.0 outside -100..100
+DQ-13,WARNING,profit_loss,593,OPM 725.0 outside -100..100
+DQ-13,WARNING,profit_loss,594,OPM 3553.0 outside -100..100
+DQ-13,WARNING,profit_loss,595,OPM 3520.0 outside -100..100
+DQ-13,WARNING,profit_loss,596,OPM 4424.0 outside -100..100
+DQ-13,WARNING,profit_loss,597,OPM 4585.0 outside -100..100
+DQ-13,WARNING,profit_loss,598,OPM 5334.0 outside -100..100
+DQ-13,WARNING,profit_loss,599,OPM 5025.0 outside -100..100
+DQ-13,WARNING,profit_loss,600,OPM 4070.0 outside -100..100
+DQ-13,WARNING,profit_loss,601,OPM 4058.0 outside -100..100
+DQ-13,WARNING,profit_loss,602,OPM 3256.0 outside -100..100
+DQ-13,WARNING,profit_loss,603,OPM 4099.0 outside -100..100
+DQ-13,WARNING,profit_loss,604,OPM 5235.0 outside -100..100
+DQ-13,WARNING,profit_loss,605,OPM 5561.0 outside -100..100
+DQ-13,WARNING,profit_loss,606,OPM 7699.0 outside -100..100
+DQ-13,WARNING,profit_loss,607,OPM 8024.0 outside -100..100
+DQ-13,WARNING,profit_loss,608,OPM 8844.0 outside -100..100
+DQ-13,WARNING,profit_loss,609,OPM 7778.0 outside -100..100
+DQ-13,WARNING,profit_loss,610,OPM 12317.0 outside -100..100
+DQ-13,WARNING,profit_loss,611,OPM 13695.0 outside -100..100
+DQ-13,WARNING,profit_loss,612,OPM 15511.0 outside -100..100
+DQ-13,WARNING,profit_loss,613,OPM 14306.0 outside -100..100
+DQ-13,WARNING,profit_loss,614,OPM 17559.0 outside -100..100
+DQ-13,WARNING,profit_loss,615,OPM 28347.0 outside -100..100
+DQ-13,WARNING,profit_loss,616,OPM 22666.0 outside -100..100
+DQ-13,WARNING,profit_loss,617,OPM 23872.0 outside -100..100
+DQ-13,WARNING,profit_loss,618,OPM 27931.0 outside -100..100
+DQ-13,WARNING,profit_loss,619,OPM 4220.0 outside -100..100
+DQ-13,WARNING,profit_loss,620,OPM 4759.0 outside -100..100
+DQ-13,WARNING,profit_loss,621,OPM 5412.0 outside -100..100
+DQ-13,WARNING,profit_loss,622,OPM 5910.0 outside -100..100
+DQ-13,WARNING,profit_loss,623,OPM 6328.0 outside -100..100
+DQ-13,WARNING,profit_loss,624,OPM 7499.0 outside -100..100
+DQ-13,WARNING,profit_loss,625,OPM 8880.0 outside -100..100
+DQ-13,WARNING,profit_loss,626,OPM 9861.0 outside -100..100
+DQ-13,WARNING,profit_loss,627,OPM 11626.0 outside -100..100
+DQ-13,WARNING,profit_loss,628,OPM 12857.0 outside -100..100
+DQ-13,WARNING,profit_loss,629,OPM 14147.0 outside -100..100
+DQ-13,WARNING,profit_loss,630,OPM 14659.0 outside -100..100
+DQ-13,WARNING,profit_loss,631,OPM 14759.0 outside -100..100
+DQ-13,WARNING,profit_loss,632,OPM -15085.0 outside -100..100
+DQ-13,WARNING,profit_loss,633,OPM -13084.0 outside -100..100
+DQ-13,WARNING,profit_loss,634,OPM -16120.0 outside -100..100
+DQ-13,WARNING,profit_loss,635,OPM -26955.0 outside -100..100
+DQ-13,WARNING,profit_loss,636,OPM -37737.0 outside -100..100
+DQ-13,WARNING,profit_loss,637,OPM -44906.0 outside -100..100
+DQ-13,WARNING,profit_loss,638,OPM -50971.0 outside -100..100
+DQ-13,WARNING,profit_loss,639,OPM -45190.0 outside -100..100
+DQ-13,WARNING,profit_loss,640,OPM -44805.0 outside -100..100
+DQ-13,WARNING,profit_loss,641,OPM -26558.0 outside -100..100
+DQ-13,WARNING,profit_loss,642,OPM -17341.0 outside -100..100
+DQ-13,WARNING,profit_loss,643,OPM -14152.0 outside -100..100
+DQ-13,WARNING,profit_loss,644,OPM -31575.0 outside -100..100
+DQ-13,WARNING,profit_loss,645,OPM -178.0 outside -100..100
+DQ-13,WARNING,profit_loss,646,OPM -225.0 outside -100..100
+DQ-13,WARNING,profit_loss,647,OPM -221.0 outside -100..100
+DQ-13,WARNING,profit_loss,648,OPM 764.0 outside -100..100
+DQ-13,WARNING,profit_loss,649,OPM 919.0 outside -100..100
+DQ-13,WARNING,profit_loss,650,OPM -262.0 outside -100..100
+DQ-13,WARNING,profit_loss,651,OPM 1669.0 outside -100..100
+DQ-13,WARNING,profit_loss,652,OPM 1772.0 outside -100..100
+DQ-13,WARNING,profit_loss,653,OPM 2072.0 outside -100..100
+DQ-13,WARNING,profit_loss,654,OPM 1016.0 outside -100..100
+DQ-13,WARNING,profit_loss,655,OPM 1264.0 outside -100..100
+DQ-13,WARNING,profit_loss,656,OPM 2577.0 outside -100..100
+DQ-13,WARNING,profit_loss,657,OPM 3363.0 outside -100..100
+DQ-13,WARNING,profit_loss,658,OPM 745.0 outside -100..100
+DQ-13,WARNING,profit_loss,659,OPM 1504.0 outside -100..100
+DQ-13,WARNING,profit_loss,660,OPM 1655.0 outside -100..100
+DQ-13,WARNING,profit_loss,661,OPM 1842.0 outside -100..100
+DQ-13,WARNING,profit_loss,662,OPM 1806.0 outside -100..100
+DQ-13,WARNING,profit_loss,663,OPM 1771.0 outside -100..100
+DQ-13,WARNING,profit_loss,664,OPM 541.0 outside -100..100
+DQ-13,WARNING,profit_loss,665,OPM -319.0 outside -100..100
+DQ-13,WARNING,profit_loss,666,OPM -390.0 outside -100..100
+DQ-13,WARNING,profit_loss,667,OPM -2163.0 outside -100..100
+DQ-13,WARNING,profit_loss,668,OPM -1757.0 outside -100..100
+DQ-13,WARNING,profit_loss,669,OPM -1829.0 outside -100..100
+DQ-13,WARNING,profit_loss,670,OPM 321.0 outside -100..100
+DQ-13,WARNING,profit_loss,697,OPM 286.0 outside -100..100
+DQ-13,WARNING,profit_loss,698,OPM 335.0 outside -100..100
+DQ-13,WARNING,profit_loss,699,OPM 288.0 outside -100..100
+DQ-13,WARNING,profit_loss,700,OPM 329.0 outside -100..100
+DQ-13,WARNING,profit_loss,701,OPM 379.0 outside -100..100
+DQ-13,WARNING,profit_loss,702,OPM 942.0 outside -100..100
+DQ-13,WARNING,profit_loss,703,OPM -437.0 outside -100..100
+DQ-13,WARNING,profit_loss,704,OPM -553.0 outside -100..100
+DQ-13,WARNING,profit_loss,705,OPM -2469.0 outside -100..100
+DQ-13,WARNING,profit_loss,706,OPM -839.0 outside -100..100
+DQ-13,WARNING,profit_loss,707,OPM 2067.0 outside -100..100
+DQ-13,WARNING,profit_loss,708,OPM 2978.0 outside -100..100
+DQ-13,WARNING,profit_loss,709,OPM 1323.0 outside -100..100
+DQ-13,WARNING,profit_loss,815,OPM -1789.0 outside -100..100
+DQ-13,WARNING,profit_loss,816,OPM -1379.0 outside -100..100
+DQ-13,WARNING,profit_loss,817,OPM -3366.0 outside -100..100
+DQ-13,WARNING,profit_loss,818,OPM -2263.0 outside -100..100
+DQ-13,WARNING,profit_loss,819,OPM -3965.0 outside -100..100
+DQ-13,WARNING,profit_loss,820,OPM -4141.0 outside -100..100
+DQ-13,WARNING,profit_loss,821,OPM -5114.0 outside -100..100
+DQ-13,WARNING,profit_loss,822,OPM -5005.0 outside -100..100
+DQ-13,WARNING,profit_loss,823,OPM -9958.0 outside -100..100
+DQ-13,WARNING,profit_loss,824,OPM -8512.0 outside -100..100
+DQ-13,WARNING,profit_loss,825,OPM -5746.0 outside -100..100
+DQ-13,WARNING,profit_loss,826,OPM -13382.0 outside -100..100
+DQ-13,WARNING,profit_loss,827,OPM -14146.0 outside -100..100
+DQ-13,WARNING,profit_loss,1041,OPM 101.0 outside -100..100
+DQ-13,WARNING,profit_loss,1342,OPM -171.0 outside -100..100
+DQ-13,WARNING,profit_loss,1362,OPM 855.0 outside -100..100
+DQ-13,WARNING,profit_loss,1363,OPM 433.0 outside -100..100
+DQ-13,WARNING,profit_loss,1364,OPM 1904.0 outside -100..100
+DQ-13,WARNING,profit_loss,1365,OPM 3164.0 outside -100..100
+DQ-13,WARNING,profit_loss,1366,OPM 2219.0 outside -100..100
+DQ-13,WARNING,profit_loss,1367,OPM 3030.0 outside -100..100
+DQ-13,WARNING,profit_loss,1368,OPM -151.0 outside -100..100
+DQ-13,WARNING,profit_loss,1369,OPM 4069.0 outside -100..100
+DQ-13,WARNING,profit_loss,1371,OPM 558.0 outside -100..100
+DQ-13,WARNING,profit_loss,1372,OPM 6521.0 outside -100..100
+DQ-13,WARNING,profit_loss,1373,OPM 16331.0 outside -100..100
+DQ-13,WARNING,profit_loss,1374,OPM 15908.0 outside -100..100
+DQ-16,WARNING,profit_loss,73,bad year nan
+DQ-16,WARNING,profit_loss,97,bad year nan
+DQ-16,WARNING,profit_loss,110,bad year nan
+DQ-16,WARNING,profit_loss,119,bad year nan
+DQ-16,WARNING,profit_loss,132,bad year nan
+DQ-16,WARNING,profit_loss,158,bad year nan
+DQ-16,WARNING,profit_loss,171,bad year nan
+DQ-16,WARNING,profit_loss,184,bad year nan
+DQ-16,WARNING,profit_loss,197,bad year nan
+DQ-16,WARNING,profit_loss,205,bad year nan
+DQ-16,WARNING,profit_loss,218,bad year nan
+DQ-16,WARNING,profit_loss,231,bad year nan
+DQ-16,WARNING,profit_loss,244,bad year nan
+DQ-16,WARNING,profit_loss,257,bad year nan
+DQ-16,WARNING,profit_loss,268,bad year nan
+DQ-16,WARNING,profit_loss,281,bad year nan
+DQ-16,WARNING,profit_loss,294,bad year nan
+DQ-16,WARNING,profit_loss,307,bad year nan
+DQ-16,WARNING,profit_loss,320,bad year nan
+DQ-16,WARNING,profit_loss,333,bad year nan
+DQ-16,WARNING,profit_loss,346,bad year nan
+DQ-16,WARNING,profit_loss,359,bad year nan
+DQ-16,WARNING,profit_loss,372,bad year nan
+DQ-16,WARNING,profit_loss,385,bad year nan
+DQ-16,WARNING,profit_loss,398,bad year nan
+DQ-16,WARNING,profit_loss,411,bad year nan
+DQ-16,WARNING,profit_loss,424,bad year nan
+DQ-16,WARNING,profit_loss,437,bad year nan
+DQ-16,WARNING,profit_loss,450,bad year nan
+DQ-16,WARNING,profit_loss,463,bad year nan
+DQ-16,WARNING,profit_loss,476,bad year nan
+DQ-16,WARNING,profit_loss,489,bad year nan
+DQ-16,WARNING,profit_loss,502,bad year nan
+DQ-16,WARNING,profit_loss,515,bad year nan
+DQ-16,WARNING,profit_loss,528,bad year nan
+DQ-16,WARNING,profit_loss,541,bad year nan
+DQ-16,WARNING,profit_loss,554,bad year nan
+DQ-16,WARNING,profit_loss,567,bad year nan
+DQ-16,WARNING,profit_loss,580,bad year nan
+DQ-16,WARNING,profit_loss,593,bad year nan
+DQ-16,WARNING,profit_loss,605,bad year nan
+DQ-16,WARNING,profit_loss,618,bad year nan
+DQ-16,WARNING,profit_loss,631,bad year nan
+DQ-16,WARNING,profit_loss,644,bad year nan
+DQ-16,WARNING,profit_loss,657,bad year nan
+DQ-16,WARNING,profit_loss,670,bad year nan
+DQ-16,WARNING,profit_loss,709,bad year nan
+DQ-16,WARNING,profit_loss,722,bad year nan
+DQ-16,WARNING,profit_loss,735,bad year nan
+DQ-16,WARNING,profit_loss,746,bad year nan
+DQ-16,WARNING,profit_loss,759,bad year nan
+DQ-16,WARNING,profit_loss,772,bad year nan
+DQ-16,WARNING,profit_loss,785,bad year nan
+DQ-16,WARNING,profit_loss,788,bad year nan
+DQ-16,WARNING,profit_loss,801,bad year nan
+DQ-16,WARNING,profit_loss,814,bad year nan
+DQ-16,WARNING,profit_loss,827,bad year nan
+DQ-16,WARNING,profit_loss,834,bad year nan
+DQ-16,WARNING,profit_loss,847,bad year nan
+DQ-16,WARNING,profit_loss,860,bad year nan
+DQ-16,WARNING,profit_loss,873,bad year nan
+DQ-16,WARNING,profit_loss,886,bad year nan
+DQ-16,WARNING,profit_loss,899,bad year nan
+DQ-16,WARNING,profit_loss,912,bad year nan
+DQ-16,WARNING,profit_loss,925,bad year nan
+DQ-16,WARNING,profit_loss,938,bad year nan
+DQ-16,WARNING,profit_loss,951,bad year nan
+DQ-16,WARNING,profit_loss,964,bad year nan
+DQ-16,WARNING,profit_loss,977,bad year nan
+DQ-16,WARNING,profit_loss,990,bad year nan
+DQ-16,WARNING,profit_loss,1003,bad year nan
+DQ-16,WARNING,profit_loss,1016,bad year nan
+DQ-16,WARNING,profit_loss,1029,bad year nan
+DQ-16,WARNING,profit_loss,1042,bad year nan
+DQ-16,WARNING,profit_loss,1055,bad year nan
+DQ-16,WARNING,profit_loss,1068,bad year nan
+DQ-16,WARNING,profit_loss,1081,bad year nan
+DQ-16,WARNING,profit_loss,1094,bad year nan
+DQ-16,WARNING,profit_loss,1107,bad year nan
+DQ-16,WARNING,profit_loss,1132,bad year nan
+DQ-16,WARNING,profit_loss,1145,bad year nan
+DQ-16,WARNING,profit_loss,1158,bad year nan
+DQ-16,WARNING,profit_loss,1171,bad year nan
+DQ-16,WARNING,profit_loss,1184,bad year nan
+DQ-16,WARNING,profit_loss,1197,bad year nan
+DQ-16,WARNING,profit_loss,1210,bad year nan
+DQ-16,WARNING,profit_loss,1223,bad year nan
+DQ-16,WARNING,profit_loss,1236,bad year nan
+DQ-16,WARNING,profit_loss,1249,bad year nan
+DQ-16,WARNING,profit_loss,1262,bad year nan
+DQ-16,WARNING,profit_loss,1275,bad year nan
+DQ-16,WARNING,profit_loss,1288,bad year nan
+DQ-16,WARNING,profit_loss,1301,bad year nan
+DQ-16,WARNING,profit_loss,1314,bad year nan
+DQ-16,WARNING,profit_loss,1327,bad year nan
+DQ-16,WARNING,profit_loss,1340,bad year nan
+DQ-16,WARNING,profit_loss,1348,bad year nan
+DQ-16,WARNING,profit_loss,1361,bad year nan
+DQ-16,WARNING,profit_loss,1374,bad year nan
