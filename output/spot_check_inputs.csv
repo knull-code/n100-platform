@@ -1,0 +1,4 @@
+company_id,year,net_profit,equity_capital,reserves,roe_engine,roe_manual,roe_diff_pct,sales_5yr_ago,sales_latest,rev_cagr5_engine,rev_cagr5_manual,cagr_diff_pct
+TCS,2024,46099.0,362.0,90127.0,50.9443,=C2/(D2+E2)*100,=ABS(G2-F2)/ABS(F2)*100,146463.0,240893.0,10.4636,=((J2/I2)^(1/5)-1)*100,=ABS(L2-K2)/ABS(K2)*100
+INFY,2024,26248.0,2071.0,86045.0,29.788,=C3/(D3+E3)*100,=ABS(G3-F3)/ABS(F3)*100,82675.0,153670.0,13.1991,=((J3/I3)^(1/5)-1)*100,=ABS(L3-K3)/ABS(K3)*100
+ITC,2024,20751.0,1248.0,73259.0,27.8511,=C4/(D4+E4)*100,=ABS(G4-F4)/ABS(F4)*100,48340.0,70866.0,7.9509,=((J4/I4)^(1/5)-1)*100,=ABS(L4-K4)/ABS(K4)*100

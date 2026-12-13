@@ -1,0 +1,6 @@
+company_id,year,net_profit_margin_pct,operating_profit_margin_pct,return_on_equity_pct,debt_to_equity,interest_coverage,asset_turnover,free_cash_flow_cr,capex_cr,earnings_per_share,book_value_per_share,dividend_payout_ratio_pct,total_debt_cr,cash_from_operations_cr,revenue_cagr_5yr,pat_cagr_5yr,eps_cagr_5yr,composite_quality_score
+RELIANCE,2024,8.79,18.07,9.96,0.58,7.73,0.51,45207.0,113581.0,51.0,512.12,10.0,458991.0,158788.0,9.61,14.68,11.95,71.2
+INFY,2024,17.08,23.7,29.79,0.09,87.52,1.13,20117.0,5093.0,63.0,211.49,,8359.0,25210.0,13.2,11.24,12.47,92.4
+HDFCBANK,2024,23.07,61.41,14.34,6.81,1.4,0.07,35669.0,16600.0,84.0,585.78,23.0,3107503.0,19069.0,21.95,23.87,15.42,60.2
+ITC,2024,29.28,37.02,27.85,0.0,362.96,0.77,18742.0,1563.0,16.0,57.45,84.0,303.0,17179.0,7.95,10.08,9.86,82.8
+TCS,2024,19.14,26.69,50.94,0.09,87.1,1.66,50429.0,6091.0,127.0,249.29,58.0,8021.0,44338.0,10.46,7.87,8.62,87.9

@@ -1,0 +1,295 @@
+# ratio_edge_cases.log - generated 2026-12-14 00:03
+# category | check | company_id | year | detail | explanation
+# data source issue: 232
+# version difference: 33
+# edge case handled: 18
+# formula discrepancy: 6
+version difference | OPM_MISMATCH | ADANIENSOL | 2024 | computed=34.39 source=30.00 | Source OPM is rounded to whole % / restated figures; small gap is rounding.
+data source issue | OPM_MISMATCH | AXISBANK | 2013 | computed=30.58 source=1353.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2014 | computed=31.47 source=2307.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2015 | computed=31.36 source=3097.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2016 | computed=32.61 source=3466.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2017 | computed=53.45 source=-5715.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2018 | computed=63.12 source=-10277.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2019 | computed=49.39 source=-5447.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2020 | computed=55.98 source=-9859.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2021 | computed=50.12 source=-2510.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2022 | computed=44.47 source=3170.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2023 | computed=34.16 source=13857.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2024 | computed=34.69 source=11952.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | AXISBANK | 2025 | computed=36.94 source=9061.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2015 | computed=32.49 source=1367.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2016 | computed=32.25 source=1986.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2017 | computed=32.60 source=2867.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2018 | computed=32.28 source=3935.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2019 | computed=29.50 source=6310.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2020 | computed=34.73 source=7608.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2021 | computed=40.64 source=6314.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2022 | computed=37.55 source=9906.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2023 | computed=30.65 source=16018.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2024 | computed=29.29 source=19987.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BAJFINANCE | 2025 | computed=30.42 source=21417.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2013 | computed=30.05 source=1006.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2014 | computed=29.78 source=809.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2015 | computed=29.98 source=902.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2016 | computed=55.44 source=-11700.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2017 | computed=43.28 source=-4372.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2018 | computed=56.65 source=-9197.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2019 | computed=48.79 source=-5414.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2020 | computed=51.44 source=-11728.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2021 | computed=51.23 source=-6957.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2022 | computed=51.12 source=-2948.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2023 | computed=40.45 source=6329.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2024 | computed=37.49 source=4102.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | BANKBARODA | 2025 | computed=37.42 source=3526.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2013 | computed=21.18 source=655.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2014 | computed=24.35 source=-672.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2015 | computed=23.51 source=-621.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2016 | computed=40.38 source=-8008.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2017 | computed=37.85 source=-5775.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2018 | computed=61.87 source=-13350.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2019 | computed=56.73 source=-11590.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2020 | computed=53.88 source=-12867.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2021 | computed=61.83 source=-18367.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2022 | computed=58.39 source=-13657.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2023 | computed=49.80 source=-9877.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2024 | computed=41.75 source=-7745.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CANBK | 2025 | computed=40.23 source=-8985.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2013 | computed=26.77 source=472.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2014 | computed=28.42 source=578.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2015 | computed=28.56 source=696.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2016 | computed=30.04 source=899.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2017 | computed=28.16 source=1143.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2018 | computed=26.10 source=1451.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2019 | computed=22.96 source=1888.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2020 | computed=27.79 source=1699.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2021 | computed=30.40 source=2094.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2022 | computed=28.83 source=2924.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2023 | computed=28.10 source=3515.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2024 | computed=28.10 source=4548.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CHOLAFIN | 2025 | computed=28.67 source=5175.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2013 | computed=73.26 source=2214.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2014 | computed=78.90 source=2147.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2015 | computed=80.94 source=2163.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2016 | computed=82.02 source=2480.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2017 | computed=82.66 source=2496.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2018 | computed=81.35 source=2826.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2019 | computed=81.07 source=3097.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2020 | computed=81.29 source=3206.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2021 | computed=77.80 source=4252.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2022 | computed=79.08 source=4553.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2023 | computed=77.91 source=5027.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2024 | computed=75.59 source=6291.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | CIPLA | 2025 | computed=74.40 source=6906.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2013 | computed=73.52 source=18087.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2014 | computed=74.84 source=17766.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2015 | computed=76.60 source=17343.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2016 | computed=75.96 source=18714.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2017 | computed=84.07 source=12448.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2018 | computed=89.10 source=9288.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2019 | computed=74.89 source=25007.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2020 | computed=77.54 source=21581.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2021 | computed=79.31 source=18628.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2022 | computed=77.47 source=24721.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2023 | computed=68.01 source=44232.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2024 | computed=66.29 source=47971.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | COALINDIA | 2025 | computed=66.78 source=46610.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2013 | computed=35.22 source=3534.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2014 | computed=31.74 source=5602.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2015 | computed=31.90 source=7214.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2016 | computed=31.75 source=9037.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2017 | computed=32.56 source=11374.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2018 | computed=34.63 source=13374.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2019 | computed=33.15 source=16592.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2020 | computed=37.20 source=14593.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2021 | computed=40.81 source=16848.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2022 | computed=41.61 source=20795.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2023 | computed=36.92 source=29932.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2024 | computed=61.41 source=-44685.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCBANK | 2025 | computed=62.61 source=-57587.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2013 | computed=96.27 source=525.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2014 | computed=96.48 source=605.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2015 | computed=96.79 source=874.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2016 | computed=94.74 source=953.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2017 | computed=96.83 source=972.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2018 | computed=96.67 source=1074.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2019 | computed=96.87 source=1215.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2020 | computed=96.12 source=1141.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2021 | computed=98.27 source=1235.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2022 | computed=98.84 source=778.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2023 | computed=99.89 source=80.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2024 | computed=99.48 source=531.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HDFCLIFE | 2025 | computed=99.28 source=725.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2014 | computed=85.94 source=3553.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2015 | computed=87.22 source=3520.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2016 | computed=84.45 source=4424.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2017 | computed=83.97 source=4585.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2018 | computed=83.57 source=5334.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2019 | computed=85.21 source=5025.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2020 | computed=86.09 source=4070.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2021 | computed=86.90 source=4058.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2022 | computed=88.98 source=3256.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2023 | computed=88.00 source=4099.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2024 | computed=86.15 source=5235.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HEROMOTOCO | 2025 | computed=86.13 source=5561.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2013 | computed=90.40 source=7699.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2014 | computed=90.85 source=8024.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2015 | computed=91.52 source=8844.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2016 | computed=92.12 source=7778.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2017 | computed=87.71 source=12317.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2018 | computed=88.11 source=13695.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2019 | computed=88.12 source=15511.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2020 | computed=87.89 source=14306.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2021 | computed=86.70 source=17559.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2022 | computed=85.47 source=28347.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2023 | computed=89.85 source=22666.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2024 | computed=88.95 source=23872.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDALCO | 2025 | computed=87.53 source=27931.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2013 | computed=84.37 source=4220.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2014 | computed=83.72 source=4759.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2015 | computed=83.07 source=5412.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2016 | computed=81.64 source=5910.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2017 | computed=80.92 source=6328.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2018 | computed=78.90 source=7499.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2019 | computed=77.41 source=8880.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2020 | computed=75.21 source=9861.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2021 | computed=75.28 source=11626.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2022 | computed=75.49 source=12857.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2023 | computed=76.65 source=14147.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2024 | computed=76.32 source=14659.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | HINDUNILVR | 2025 | computed=76.45 source=14759.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2013 | computed=70.59 source=-15085.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2014 | computed=66.40 source=-13084.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2015 | computed=70.53 source=-16120.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2016 | computed=88.12 source=-26955.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2017 | computed=104.76 source=-37737.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2018 | computed=117.12 source=-44906.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2019 | computed=116.38 source=-50971.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2020 | computed=100.62 source=-45190.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2021 | computed=102.41 source=-44805.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2022 | computed=84.69 source=-26558.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2023 | computed=72.57 source=-17341.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2024 | computed=62.41 source=-14152.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIBANK | 2025 | computed=69.63 source=-31575.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2013 | computed=104.46 source=-178.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2014 | computed=105.19 source=-225.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2015 | computed=105.24 source=-221.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2016 | computed=87.34 source=764.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2017 | computed=87.78 source=919.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2018 | computed=103.79 source=-262.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2019 | computed=85.05 source=1669.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2020 | computed=84.61 source=1772.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2021 | computed=82.97 source=2072.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2022 | computed=93.66 source=1016.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2023 | computed=92.93 source=1264.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2024 | computed=87.42 source=2577.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIGI | 2025 | computed=85.57 source=3363.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2013 | computed=96.28 source=745.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2014 | computed=93.13 source=1504.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2015 | computed=95.20 source=1655.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2016 | computed=91.17 source=1842.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2017 | computed=95.22 source=1806.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2018 | computed=95.44 source=1771.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2019 | computed=98.70 source=541.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2020 | computed=101.52 source=-319.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2021 | computed=100.47 source=-390.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2022 | computed=103.40 source=-2163.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2023 | computed=103.48 source=-1757.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2024 | computed=102.03 source=-1829.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | ICICIPRULI | 2025 | computed=99.59 source=321.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2013 | computed=90.71 source=855.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2014 | computed=96.11 source=433.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2015 | computed=86.33 source=1904.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2016 | computed=80.40 source=3164.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2017 | computed=88.06 source=2219.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2018 | computed=86.84 source=3030.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2019 | computed=100.53 source=-151.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2020 | computed=88.62 source=4069.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2021 | computed=99.98 source=2.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2022 | computed=97.85 source=558.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2023 | computed=88.02 source=6521.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2024 | computed=76.30 source=16331.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDIGO | 2025 | computed=79.20 source=15908.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2013 | computed=27.88 source=286.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2014 | computed=30.95 source=335.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2015 | computed=32.33 source=288.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2016 | computed=35.28 source=329.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2017 | computed=39.46 source=379.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2018 | computed=37.93 source=942.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2019 | computed=41.70 source=-437.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2020 | computed=43.81 source=-553.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2021 | computed=55.16 source=-2469.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2022 | computed=51.39 source=-839.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2023 | computed=42.69 source=2067.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2024 | computed=38.55 source=2978.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | INDUSINDBK | 2025 | computed=41.03 source=1323.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+version difference | OPM_MISMATCH | JIOFIN | 2023 | computed=86.67 source=88.00 | Source OPM is rounded to whole % / restated figures; small gap is rounding.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2013 | computed=60.92 source=-1789.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2014 | computed=58.84 source=-1379.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2015 | computed=72.96 source=-3366.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2016 | computed=56.57 source=-2263.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2017 | computed=66.44 source=-3965.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2018 | computed=66.87 source=-4141.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2019 | computed=66.23 source=-5114.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2020 | computed=67.45 source=-5005.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2021 | computed=90.83 source=-9958.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2022 | computed=90.98 source=-8512.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2023 | computed=79.44 source=-5746.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2024 | computed=83.67 source=-13382.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+data source issue | OPM_MISMATCH | KOTAKBANK | 2025 | computed=79.42 source=-14146.00 | Large gap: source opm_percentage inconsistent with its own sales/operating_profit.
+version difference | OPM_MISMATCH | SUNPHARMA | 2024 | computed=26.84 source=28.00 | Source OPM is rounded to whole % / restated figures; small gap is rounding.
+version difference | ROCE_MISMATCH | HAL | 2024 | engine=3180.75 source=38.90 | Source ROCE uses average capital / different year; engine uses year-end capital.
+version difference | ROE_MISMATCH | HAL | 2024 | engine=3816.58 source=28.90 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROCE_MISMATCH | INDIGO | 2024 | engine=1112.55 source=24.50 | Source ROCE uses average capital / different year; engine uses year-end capital.
+version difference | ROCE_MISMATCH | NESTLEIND | 2024 | engine=147.46 source=185.43 | Source ROCE uses average capital / different year; engine uses year-end capital.
+version difference | ROE_MISMATCH | NESTLEIND | 2024 | engine=117.75 source=135.61 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROE_MISMATCH | ADANIENT | 2024 | engine=8.53 source=13.64 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROCE_MISMATCH | ADANIGREEN | 2024 | engine=8.94 source=96.50 | Source ROCE uses average capital / different year; engine uses year-end capital.
+edge case handled | PAT_CAGR_5YR_TURNAROUND | ADANIGREEN | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+edge case handled | EPS_CAGR_5YR_TURNAROUND | ADANIGREEN | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+version difference | ROCE_MISMATCH | TRENT | 2024 | engine=39.32 source=23.80 | Source ROCE uses average capital / different year; engine uses year-end capital.
+version difference | ROE_MISMATCH | TRENT | 2024 | engine=36.31 source=27.20 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+formula discrepancy | ROCE_MISMATCH | ICICIPRULI | 2024 | engine=32.76 source=8.75 | Bank/NBFC: capital employed excludes deposits in source; ROCE not comparable, use roce_vs_sector_pp.
+version difference | ROE_MISMATCH | BPCL | 2024 | engine=35.51 source=41.90 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROCE_MISMATCH | BOSCHLTD | 2024 | engine=26.70 source=20.60 | Source ROCE uses average capital / different year; engine uses year-end capital.
+formula discrepancy | ROCE_MISMATCH | PNB | 2024 | engine=118.22 source=1.63 | Bank/NBFC: capital employed excludes deposits in source; ROCE not comparable, use roce_vs_sector_pp.
+version difference | ROE_MISMATCH | PNB | 2024 | engine=61.32 source=8.70 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+edge case handled | PAT_CAGR_5YR_TURNAROUND | PNB | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+edge case handled | EPS_CAGR_5YR_TURNAROUND | PNB | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+version difference | ROE_MISMATCH | TATAMOTORS | 2024 | engine=37.46 source=49.40 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+edge case handled | PAT_CAGR_5YR_TURNAROUND | TATAMOTORS | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+edge case handled | EPS_CAGR_5YR_TURNAROUND | TATAMOTORS | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+formula discrepancy | ROCE_MISMATCH | CHOLAFIN | 2024 | engine=3.15 source=10.40 | Bank/NBFC: capital employed excludes deposits in source; ROCE not comparable, use roce_vs_sector_pp.
+edge case handled | REVENUE_CAGR_5YR_INSUFFICIENT | JIOFIN | 2024 | value stored as NULL | Fewer than 5 years of history for this company.
+edge case handled | PAT_CAGR_5YR_INSUFFICIENT | JIOFIN | 2024 | value stored as NULL | Fewer than 5 years of history for this company.
+edge case handled | EPS_CAGR_5YR_INSUFFICIENT | JIOFIN | 2024 | value stored as NULL | Fewer than 5 years of history for this company.
+edge case handled | PAT_CAGR_5YR_TURNAROUND | JINDALSTEL | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+edge case handled | EPS_CAGR_5YR_TURNAROUND | JINDALSTEL | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+version difference | ROCE_MISMATCH | IRCTC | 2024 | engine=46.05 source=53.80 | Source ROCE uses average capital / different year; engine uses year-end capital.
+version difference | ROE_MISMATCH | IRCTC | 2024 | engine=34.40 source=40.40 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROE_MISMATCH | COALINDIA | 2024 | engine=45.17 source=52.00 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROCE_MISMATCH | GODREJCP | 2024 | engine=3.21 source=26.49 | Source ROCE uses average capital / different year; engine uses year-end capital.
+version difference | ROE_MISMATCH | GODREJCP | 2024 | engine=-4.45 source=6.77 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+edge case handled | PAT_CAGR_5YR_DECLINE_TO_LOSS | GODREJCP | 2024 | value stored as NULL | Profit -> loss; CAGR undefined for a negative end value.
+edge case handled | EPS_CAGR_5YR_DECLINE_TO_LOSS | GODREJCP | 2024 | value stored as NULL | Profit -> loss; CAGR undefined for a negative end value.
+version difference | ROE_MISMATCH | TATASTEEL | 2024 | engine=-5.33 source=6.55 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+edge case handled | PAT_CAGR_5YR_DECLINE_TO_LOSS | TATASTEEL | 2024 | value stored as NULL | Profit -> loss; CAGR undefined for a negative end value.
+edge case handled | EPS_CAGR_5YR_DECLINE_TO_LOSS | TATASTEEL | 2024 | value stored as NULL | Profit -> loss; CAGR undefined for a negative end value.
+formula discrepancy | ROCE_MISMATCH | LICI | 2024 | engine=56.97 source=63.79 | Bank/NBFC: capital employed excludes deposits in source; ROCE not comparable, use roce_vs_sector_pp.
+version difference | ROE_MISMATCH | LICI | 2024 | engine=49.45 source=63.61 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+edge case handled | EPS_CAGR_5YR_INSUFFICIENT | LICI | 2024 | value stored as NULL | Fewer than 5 years of history for this company.
+version difference | ROCE_MISMATCH | BEL | 2024 | engine=4155.91 source=34.60 | Source ROCE uses average capital / different year; engine uses year-end capital.
+version difference | ROE_MISMATCH | BEL | 2024 | engine=4744.05 source=26.30 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+data source issue | ROE_MISMATCH | TCS | 2024 | engine=50.94 source=0.52 | Source value looks like a ratio, not %, or is corrupt (e.g. TCS 0.52). Engine value used for analytics.
+version difference | ROE_MISMATCH | PFC | 2024 | engine=26.16 source=19.49 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROCE_MISMATCH | LT | 2024 | engine=135.95 source=17.18 | Source ROCE uses average capital / different year; engine uses year-end capital.
+version difference | ROE_MISMATCH | LT | 2024 | engine=77.67 source=10.49 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROCE_MISMATCH | LTIM | 2024 | engine=28.39 source=34.10 | Source ROCE uses average capital / different year; engine uses year-end capital.
+formula discrepancy | ROCE_MISMATCH | BAJFINANCE | 2024 | engine=5.22 source=11.90 | Bank/NBFC: capital employed excludes deposits in source; ROCE not comparable, use roce_vs_sector_pp.
+version difference | ROCE_MISMATCH | ASIANPAINT | 2024 | engine=35.62 source=41.75 | Source ROCE uses average capital / different year; engine uses year-end capital.
+formula discrepancy | ROCE_MISMATCH | BAJAJFINSV | 2024 | engine=11.45 source=21.14 | Bank/NBFC: capital employed excludes deposits in source; ROCE not comparable, use roce_vs_sector_pp.
+version difference | ROE_MISMATCH | BAJAJFINSV | 2024 | engine=25.85 source=11.72 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+version difference | ROE_MISMATCH | ADANIPOWER | 2024 | engine=48.28 source=57.10 | Source ROE uses average equity / different year; engine uses year-end equity. Source kept for display only.
+edge case handled | PAT_CAGR_5YR_TURNAROUND | ADANIPOWER | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+edge case handled | EPS_CAGR_5YR_TURNAROUND | ADANIPOWER | 2024 | value stored as NULL | Loss -> profit; CAGR undefined for a negative base.
+version difference | ROCE_MISMATCH | M&M | 2024 | engine=13.42 source=26.98 | Source ROCE uses average capital / different year; engine uses year-end capital.
